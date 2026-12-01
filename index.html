@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -33,13 +34,14 @@
     function openDashboard(role) {
       if (role === "admin") {
         window.location.href = "dashboard/admin-dashboard.html";
-      } else {
+      } else if (role === "staff") {
         window.location.href = "dashboard/staff-dashboard.html";
+      } else if (role === "student") {
+        window.location.href = "dashboard/student-dashboard.html";
       }
     }
 
     document.getElementById("login-form").addEventListener("submit", function (event) {
-      // Keep the form from reloading the page.
       event.preventDefault();
 
       const username = document.getElementById("username").value.trim();
